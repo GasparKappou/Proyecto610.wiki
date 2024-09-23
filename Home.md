@@ -4,6 +4,7 @@ On this project we'll try to re-create the game "Pokédle" in the way we think i
 
 APIs on use:
 PokeAPI: https://pokeapi.co/docs/v2
+StopLight: https://pokedleteruel.stoplight.io/
 
 Tools:
 HTML, Java, React
