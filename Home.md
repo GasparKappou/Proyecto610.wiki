@@ -1,5 +1,7 @@
 # Pokédle but better!
 
+![pokedleLogo](https://github.com/GasparKappou/Proyecto610/blob/main/Pokedle/src/main/resources/static/src/img/pokedleLogo.png)
+
 On this project we'll try to re-create the game "Pokédle" in the way we think it could be more fun.
 
 APIs on use:
@@ -7,6 +9,6 @@ APIs on use:
 * StopLight: https://pokedleteruel.stoplight.io/
 
 Tools:
-HTML, Java, React
+HTML, JavaScript, React
 
 Trello: https://trello.com/invite/b/66f1eecc4a84ffc7953d0f37/ATTIe7adab139041b2602eed4e8783fb8313AE4A07EC/proyecto-teruel-3
