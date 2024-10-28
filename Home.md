@@ -11,6 +11,6 @@ APIs on use:
 * StopLight: https://pokedleteruel.stoplight.io/
 
 Tools:
-HTML, JavaScript, SQL, Thymeleaf
+HTML, JavaScript, SQL, Thymeleaf, TailwindCSS
 
 Trello: https://trello.com/invite/b/66f1eecc4a84ffc7953d0f37/ATTIe7adab139041b2602eed4e8783fb8313AE4A07EC/proyecto-teruel-3
