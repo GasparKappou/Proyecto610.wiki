@@ -4,6 +4,8 @@
 
 On this project we'll try to re-create the game "Pokédle" in the way we think it could be more fun.
 
+with the use of SQL databases, JSONs provided by pokeAPI and thymeleaf templates, the pokedle web-project in springboot is flourishing!
+
 APIs on use:
 * PokeAPI: https://pokeapi.co/docs/v2
 * StopLight: https://pokedleteruel.stoplight.io/
